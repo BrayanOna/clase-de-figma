@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 456" role="img" aria-label="Jarrón de terracota con una rama verde">
+  <defs>
+    <linearGradient id="v" x1="0" x2="1"><stop offset="0" stop-color="#a65f43"/><stop offset=".45" stop-color="#b8704f"/><stop offset=".8" stop-color="#9a583d"/><stop offset="1" stop-color="#7a4533"/></linearGradient>
+  </defs>
+  <rect width="456" height="456" fill="#d9d3b9"/>
+  <path d="M80 333V147a139 139 0 0 1 278 0v186Z" fill="#ede6d2"/>
+  <rect y="333" width="456" height="123" fill="#b3ab88"/>
+  <ellipse cx="251" cy="402" rx="141" ry="20" fill="#9f9873"/>
+  <g fill="none" stroke="#4d6240" stroke-width="3" stroke-linecap="round">
+    <path d="M227 252C228 220 238 180 264 126"/><path d="M240 195C225 175 205 160 190 142"/><path d="M232 215C245 195 265 185 285 168"/>
+  </g>
+  <path d="M262 130C245 100 255 80 293 64 300 95 285 118 262 130Z" fill="#657a4e"/>
+  <path d="M138 129C170 135 195 150 208 185 170 185 145 160 138 129Z" fill="#657a4e"/>
+  <path d="M222 135C240 145 248 170 240 192 225 182 215 160 222 135Z" fill="#6b7d4f"/>
+  <path d="M348 146C325 175 290 185 250 200 262 168 310 135 348 146Z" fill="#657a4e"/>
+  <path d="M193 255C195 290 150 310 150 345 150 385 170 401 195 401H255C285 401 300 385 300 345 300 310 262 290 258 255Z" fill="url(#v)"/>
+  <ellipse cx="225" cy="253" rx="32" ry="7" fill="#7a4533"/>
+</svg>

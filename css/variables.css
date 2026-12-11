@@ -1,0 +1,18 @@
+/* Tokens de diseño */
+:root {
+  --color-bg: #f6f5ef;
+  --color-sidebar: #fbfaf6;
+  --color-card: #e8e5d9;
+  --color-ink: #232619;
+  --color-ink-soft: #3d4034;
+  --color-brand: #2d3a26;
+  --color-line: #dedcd0;
+
+  --font-display: "Newsreader", "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+  --sidebar-w: 288px;
+  --radius-card: 24px;
+  --radius-btn: 8px;
+  --gutter: 40px;
+}
